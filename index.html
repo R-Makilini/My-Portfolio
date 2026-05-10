@@ -1,0 +1,233 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Makilini's Portfolio</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <!-- Navbar -->
+  <header>
+    <nav>
+      <h2 class="logo">~/makilini</h2>
+      <ul class="nav-links">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <button id="mode-toggle">
+        <i class="fa-solid fa-moon"></i>
+      </button>
+    </nav>
+  </header> 
+
+  <!-- Hero Section -->
+
+  <section id="home" class="hero">
+    <div class="hero-content">
+      <p class="small-title">Hello, It's me</p>
+      <h1>
+      <span>
+        Makilini <br>
+        Ravichchandran</span>
+      </h1>
+      <h3 id="role">Frontend Developer</h3>
+      <p class="description">
+        Building modern responsive websites with HTML, CSS,
+        JavaScript and creative UI designs.
+      </p>
+      <div class="social-media">    
+        <a href="https://github.com/R-Makilini"><i class='fa-brands fa-github'></i></a>
+        <a href="https://www.linkedin.com/in/makilini-ravichchandran-0b51583ba/"><i class='bx bxl-linkedin-square' ></i></a>
+        <a href="mailto:makiliniraku2006@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      </div>
+      <div class="buttons">
+        <a href="#contact" class="btn-primary">Contact me</a>
+        <button class="btn-secondary"> More about me</button>
+      </div>
+    </div>
+
+    <!--Image-->
+    <div class="hero-image">
+      <img src="it'z me2.png" alt="">
+    </div>
+  </section>
+
+  <!-- ABOUT SECTION -->
+
+  <section class="about" id="about">
+    <div class="about-card">
+      <span class="about-tag">ABOUT ME</span>
+      <h2>Who Am I?</h2>
+      <p>Hello! I am a student at UKI where I am learning
+        HTML, CSS, JavaScript, MongoDB, Tailwind CSS,
+        OOP concepts and Frontend,backend Development.
+        I love building modern websites with creative UI design.
+      </p>
+    </div>
+  </section>
+
+<!-- SKILLS SECTION -->
+  <section class="skills" id="skills">
+    <div class="skills-header">
+      <span>MY SKILLS</span>
+      <h2>Tech Stack</h2>
+    </div>
+    <div class="skills-grid">
+      <div class="skill-card">
+        <i class='bx bxl-html5'></i>
+      <h3 >HTML</h3>
+      </div>
+     <div class="skill-card">
+        <i class='bx bxl-css3'></i>
+      <h3>CSS</h3>
+      </div>
+
+      <div class="skill-card">
+        <i class='bx bxl-javascript'></i>
+      <h3>JavaScript</h3>
+      </div>
+
+      <div class="skill-card">
+        <i class='bx bxl-mongodb'></i>
+      <h3>MongoDB</h3>
+      </div>
+
+      <div class="skill-card">
+        <i class='bx bxl-tailwind-css'></i>
+      <h3>Tailwind</h3>
+      </div>
+
+      <div class="skill-card">
+        <i class='bx bx-code-alt'></i>
+      <h3>OOP</h3>
+      </div>
+    </div>
+  </section>
+
+  <!--form-->
+
+  <section id="contact" class="min-h-screen flex items-center justify-center px-3 bg-[#0b0f19] text-white">
+  <div class="w-full max-w-5xl">
+      <div class="text-center mb-10">
+      <p class="text-blue-400">GET IN TOUCH</p>
+      <h2 class="text-4xl font-bold">Contact Me</h2>
+      </div>
+
+    <!-- GRID -->
+   <div class="grid md:grid-cols-2 gap-10">
+
+    <!--  LEFT BOX (LET'S TALK) -->
+      <div class="bg-white/5 p-8 rounded-2xl shadow-lg border border-white/10">
+        <h3 class="text-2xl font-semibold mb-3">Let's Talk</h3>
+        <p class="text-gray-400 mb-6">
+          Feel free to contact me for projects or collaboration.
+        </p>
+
+        <div class="space-y-4">
+
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-envelope text-blue-400"></i>
+            <span>makiliniraku2006@gmail.com</span>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-phone text-blue-400"></i>
+            <span>+94 74 369 0754</span>
+          </div>
+
+          <div class="flex items-center gap-3">
+            <i class="fa-solid fa-location-dot text-blue-400"></i>
+            <span>Kilinichchi</span>
+          </div>
+          <div class="social-media">
+             
+          <a href="https://github.com/R-Makilini"><i class='fa-brands fa-github'></i></a>
+          <a href="https://www.linkedin.com/in/makilini-ravichchandran-0b51583ba/"><i class='bx bxl-linkedin-square' ></i></a>
+          <a href="mailto:makiliniraku2006@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+          </div>
+
+
+        </div>
+
+      </div>
+
+      <!-- RIGHT BOX (FORM) -->
+      <div class="bg-white/5 p-8 rounded-2xl shadow-lg border border-white/10">
+
+        <form id="contactForm" class="space-y-4">
+
+          <input type="text" placeholder="Your Name"
+            class="w-full p-3 rounded-lg bg-black/20 outline-none border border-white/10">
+
+          <input type="email" placeholder="Your Email"
+            class="w-full p-3 rounded-lg bg-black/20 outline-none border border-white/10">
+
+          <textarea placeholder="Your Message" rows="6"
+            class="w-full p-3 rounded-lg bg-black/20 outline-none border border-white/10"></textarea>
+
+          <button type="submit"
+            class="w-full bg-blue-600 hover:bg-blue-700 p-3 rounded-lg transition">
+            Send Message
+          </button>
+
+        </form>
+
+      </div>
+
+    </div>
+  </div>
+
+</section>
+
+<!-- FOOTER -->
+
+<footer class="border-t border-white/10 py-6  mt-5">
+
+  <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-4">
+
+    <!-- Left -->
+    <h2 class="text-blue-400 text-xl font-bold">
+      ~/makilini
+    </h2>
+
+    <!-- Center -->
+    <p class="text-gray-400 text-sm text-center">
+      © 2026 Makilini Ravichchandran. All Rights Reserved.
+    </p>
+
+    <!-- Right Social -->
+    <div class="flex gap-4 text-xl">
+
+      <a href="https://github.com/R-Makilini"
+         class="w-10 h-10 flex items-center justify-center rounded-full border border-blue-400 text-blue-400 hover:bg-blue-400 hover:text-black transition">
+
+        <i class="fa-brands fa-github"></i>
+      </a>
+
+      <a href="https://www.linkedin.com/in/makilini-ravichchandran-0b51583ba/"
+         class="w-10 h-10 flex items-center justify-center rounded-full border border-blue-400 text-blue-400 hover:bg-blue-400 hover:text-black transition">
+
+        <i class='bx bxl-linkedin-square'></i>
+      </a>
+
+      <a href="mailto:makiliniraku2006@gmail.com"
+         class="w-10 h-10 flex items-center justify-center rounded-full border border-blue-400 text-blue-400 hover:bg-blue-400 hover:text-black transition">
+
+        <i class="fa-solid fa-envelope"></i>
+      </a>
+
+    </div>
+
+  </div>
+
+</footer>
+<script src="script.js"></script>
+</body>
+</html>  
